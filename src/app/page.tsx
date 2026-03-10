@@ -1,4 +1,5 @@
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
+import Profile from "@/components/landing/profile";
+import { GithubIcon, LinkedinIcon, LocationEditIcon, MailIcon, PhoneIcon } from "lucide-react";
 export default function PortfolioPage() {
   return (
     /* El contenedor principal */
@@ -17,9 +18,7 @@ export default function PortfolioPage() {
           - col-span-3: Ocupa 3 de las 12 columnas.
           - row-span-3: Ocupa 3 de las 6 filas.
         */}
-        <div className="md:col-span-3 md:row-span-3 border border-zinc-800 rounded-2xl p-4">
-          (3x3)
-        </div>
+        <Profile />
 
         {/* Caja 2: Hero (La grande central) 
           - col-span-6: Ocupa las 6 columnas centrales.
