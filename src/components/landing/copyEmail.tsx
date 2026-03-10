@@ -15,7 +15,7 @@ export function CopyEmail() {
             <Button
                 variant="ghost"
                 size="sm"
-                className="h-8 text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/50 cursor-pointer"
+                className="h-8 text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/50 cursor-po"
                 onClick={() => copyToClipboard(email)}
             >
                 <span className="text-xs font-mono">{hasCopied ? "Copiado!" : email}</span>
