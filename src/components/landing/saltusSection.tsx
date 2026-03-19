@@ -1,4 +1,5 @@
 'use client'
+import Image from "next/image"
 import { Badge } from "../ui/badge"
 import { ProjectButton } from "./proyectButton"
 
@@ -11,7 +12,7 @@ export default function SaltusSection() {
                     <div className="flex items-center gap-2 mb-2">
                         <div className="w-8 h-8 bg-zinc-100 rounded-lg flex items-center justify-center">
                             {/* Aquí iría tu logo de Saltus */}
-                            <span className="text-zinc-950 font-bold text-sm">S</span>
+                            <Image src="/projects/sac/logo_oficial.svg" alt="Logo" width={24} height={24} />
                         </div>
                         <h3 className="text-xl font-bold text-zinc-100 tracking-tight">Saltus</h3>
                     </div>
@@ -30,8 +31,10 @@ export default function SaltusSection() {
                 </div>
 
                 {/* Parte Inferior: Link Externo */}
-                <ProjectButton id="saltus" title="Saltus" status="En desarrollo" />
-                <ProjectButton id="sac" title="SAC | Sistema de agendamiento de citas" />
+                <div className="hidden md:flex flex-col gap-2 w-full">
+                    <ProjectButton id="saltus" title="Saltus" status="En desarrollo" />
+                    <ProjectButton id="sac" title="SAC | Sistema de agendamiento de citas" />
+                </div>
             </div>
         </>
     )
