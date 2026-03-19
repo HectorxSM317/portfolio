@@ -5,7 +5,7 @@ import { CopyEmail } from "./copyEmail";
 
 export default function Profile() {
     return (
-        <section className="md:col-span-3 md:row-span-3 border-zinc-800 rounded-2xl p-4 flex flex-col justify-center h-full">
+        <>
             <div className="flex items-center gap-4">
                 <Avatar className="w-16 h-16">
                     <AvatarImage src="https://github.com/shadcn.png" />
@@ -16,7 +16,7 @@ export default function Profile() {
                         <p className="md:text-lg text-sm font-semibold">Hector Salgado</p>
                         <Badge variant="outline" className="text-xs bg-green-500/20 text-green-500 border-green-500/20 animate-pulse">Disponible</Badge>
                     </div>
-                    <p className="text-sm text-zinc-400">Desarrollador de Software</p>
+                    <p className="text-sm text-zinc-400">Desarrollador web | Mobile</p>
                 </div>
             </div>
             <div className="flex flex-col gap-2 mt-4">
@@ -26,14 +26,14 @@ export default function Profile() {
                 <div className="flex items-center gap-2 group cursor-pointer">
                     <LinkedinIcon className="w-4 h-4 text-zinc-400 transition-colors group-hover:text-zinc-200" />
                     <a target="_blank" href="https://www.linkedin.com/in/hectorsalgadom" className="text-sm text-zinc-400 transition-colors group-hover:text-zinc-200">
-                        linkedin.com/in/hectorsalgadom</a>
+                        hectorsalgadom</a>
                 </div>
                 <div className="flex items-center gap-2 cursor-pointer group mt-2">
                     <GithubIcon className="w-4 h-4 text-zinc-400 group-hover:text-zinc-200" />
-                    <a target="_blank" href="https://github.com/hectorsalgadom" className="text-sm text-zinc-400 transition-colors group-hover:text-zinc-200">github.com/hectorsalgadom</a>
+                    <a target="_blank" href="https://github.com/HectorxSM317" className="text-sm text-zinc-400 transition-colors group-hover:text-zinc-200">
+                        HectorxSM317</a>
                 </div>
             </div>
-
-        </section>
+        </>
     )
 }

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+
+
+
 :root {
   --radius: 0.625rem;
   --background: oklch(1 0 0);
@@ -69,4 +72,18 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.439 0 0);
+}
+
+@theme {
+  --animate-scroll: scroll 20s linear infinite;
+
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
