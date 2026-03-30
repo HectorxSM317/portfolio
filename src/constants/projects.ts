@@ -8,6 +8,7 @@ export interface Project {
     imageWeb: string;
     imageMobile?: string;
     mobileGallery?: string[];
+    webGallery?: string[];
     link?: string;
     github?: string;
 }
@@ -36,7 +37,7 @@ export const PROJECTS_DATA: Record<string, Project> = {
         concepts: [
             { label: 'Push Notifications', description: 'Alertas nativas con FCM y Expo Notifications' },
             { label: 'Multi-tenant', description: 'Datos aislados por negocio en infraestructura compartida' },
-            { label: 'REST API', description: 'Backend propio en Go Fiber sin depender de BaaS' },],
+            { label: 'REST API', description: 'Consumo de backend propio en Go' },],
         imageWeb: '/projects/sac/sac_1.png',
         imageMobile: '/projects/sac/dashboard.png',
         mobileGallery: ['/projects/sac/login.png', '/projects/sac/registro.png', '/projects/sac/agenda.png', '/projects/sac/cita_rapida.png', '/projects/sac/servicios.png', '/projects/sac/config.png'],
@@ -50,10 +51,12 @@ export const PROJECTS_DATA: Record<string, Project> = {
         description: 'Gestión académica y comunicación en tiempo real para instituciones educativas.',
         techStack: ['Next.js', 'Supabase', 'Tailwind CSS'],
         concepts: [
-            { label: 'AbortController', description: 'Cancela fetch en vuelo cuando el componente se desmonta' },
-            { label: 'Server Actions', description: 'Mutaciones directas al servidor sin API Route adicional' },
-            { label: 'Server Components', description: 'HTML generado en servidor, cero JS enviado al cliente' },],
-        imageWeb: '/projects/vigia-desktop.png',
+            { label: 'AbortController', description: 'Cancela fetch en curso cuando el componente se desmonta' },
+            { label: 'Server Actions', description: 'Mutaciones directas al servidor' },
+            { label: 'Server Components', description: 'HTML generado en servidor' },],
+        imageWeb: '/projects/vigia-school/dashboard.png',
+        link: 'https://vigia-school.vercel.app',
+        webGallery: ['/projects/vigia-school/dashboard.png', '/projects/vigia-school/alumnList.png', '/projects/vigia-school/attendance.png'],
     },
     project3: {
         id: 'project3',

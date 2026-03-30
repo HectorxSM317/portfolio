@@ -4,11 +4,14 @@ import MobileProjectFeed from "@/components/portfolio/MobileProjectFeed";
 import Profile from "@/components/portfolio/Profile";
 import ProjectCard from "@/components/portfolio/ProjectCard";
 import SaltusSection from "@/components/portfolio/SaltusSection";
+import { ProjectScrollHandler } from "@/components/portfolio/ProjectScrollHandler";
+
 export default function PortfolioPage() {
 
   return (
     /* El contenedor principal */
     <main className="min-h-screen md:h-screen md:overflow-hidden flex flex-col p-4 md:p-6 bg-zinc-950 text-white">
+      <ProjectScrollHandler />
       {/* Mobile View */}
       <div className="flex flex-col gap-6 md:hidden w-full pb-12">
         <div className="border border-zinc-800 rounded-2xl p-4 bg-zinc-900/20">
@@ -42,7 +45,7 @@ export default function PortfolioPage() {
           className="md:col-span-3 md:row-span-2 rounded-2xl md:p-6 lg:p-0 animate-fade-up"
           style={{ animationDelay: '450ms' }}
         >
-          <ProjectCard id="vigia" />
+          <ProjectCard id="vigia" status="live" />
         </section>
         {/* 3. Central Stage */}
         <div

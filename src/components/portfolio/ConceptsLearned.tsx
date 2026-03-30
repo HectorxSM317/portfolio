@@ -1,9 +1,9 @@
 'use client';
-import { useProyectStore } from '@/store/useProyectStore';
+import { useProjectStore } from '@/store/useProjectStore';
 import { PROJECTS_DATA } from '@/constants/projects';
 
 export default function ConceptsLearned() {
-    const activeId = useProyectStore((state) => state.proyectActive);
+    const activeId = useProjectStore((state) => state.projectActive);
     const project = PROJECTS_DATA[activeId];
 
     if (!project) return null;

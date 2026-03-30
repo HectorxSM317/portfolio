@@ -1,16 +1,16 @@
 'use client';
-import { useProyectStore } from "../../store/useProyectStore";
+import { useProjectStore } from "../../store/useProjectStore";
 import { PROJECTS_DATA } from "@/constants/projects";
 import { Badge } from "../ui/badge";
 import { Button } from "../ui/button";
 
 export function ProjectButton({ id, title, status }: { id: keyof typeof PROJECTS_DATA, title: string, status?: string }) {
-    const { proyectActive, setProyectActive } = useProyectStore();
-    const isActive = proyectActive === id;
+    const { projectActive, setProjectActive } = useProjectStore();
+    const isActive = projectActive === id;
 
     return (
         <Button
-            onClick={() => setProyectActive(id)}
+            onClick={() => setProjectActive(id)}
             className="group flex items-center justify-between w-full p-3 rounded-xl bg-zinc-900 border border-zinc-800 hover:border-zinc-700 transition-all cursor-pointer"
         >
             <span className="text-xs font-medium text-zinc-300">{title}</span>

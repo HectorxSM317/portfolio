@@ -1,5 +1,5 @@
 'use client';
-import { useProyectStore } from '@/store/useProyectStore';
+import { useProjectStore } from '@/store/useProjectStore';
 import { PROJECTS_DATA } from '@/constants/projects';
 
 interface ProjectCardProps {
@@ -8,15 +8,15 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({ id, status = 'en-desarrollo' }: ProjectCardProps) {
-    const { proyectActive, setProyectActive } = useProyectStore();
+    const { projectActive, setProjectActive } = useProjectStore();
     const project = PROJECTS_DATA[id];
-    const isActive = proyectActive === id;
+    const isActive = projectActive === id;
 
     if (!project) return null;
 
     return (
         <div
-            onClick={() => setProyectActive(id)}
+            onClick={() => setProjectActive(id)}
             className={`
                 relative flex flex-col h-full rounded-xl overflow-hidden
                 cursor-pointer border transition-all duration-300
