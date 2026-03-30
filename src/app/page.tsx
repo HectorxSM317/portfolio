@@ -1,9 +1,9 @@
-import { CentralStage } from "@/components/landing/centralStage";
-import ConceptsLearned from "@/components/landing/conceptsLearned";
-import MobileProjectFeed from "@/components/landing/mobileProjectFeed";
-import Profile from "@/components/landing/profile";
-import ProjectCard from "@/components/landing/projectCard";
-import SaltusSection from "@/components/landing/saltusSection";
+import { CentralStage } from "@/components/portfolio/CentralStage";
+import ConceptsLearned from "@/components/portfolio/ConceptsLearned";
+import MobileProjectFeed from "@/components/portfolio/MobileProjectFeed";
+import Profile from "@/components/portfolio/Profile";
+import ProjectCard from "@/components/portfolio/ProjectCard";
+import SaltusSection from "@/components/portfolio/SaltusSection";
 export default function PortfolioPage() {
 
   return (

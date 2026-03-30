@@ -1,7 +1,7 @@
 'use client'
 import Image from "next/image"
 import { Badge } from "../ui/badge"
-import { ProjectButton } from "./proyectButton"
+import { ProjectButton } from "./ProjectButton"
 
 export default function SaltusSection() {
     return (

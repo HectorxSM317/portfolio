@@ -1,7 +1,7 @@
 import { Copy, GithubIcon, LinkedinIcon, LocationEditIcon, MailIcon, MapPin, PhoneIcon } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import { CopyEmail } from "./copyEmail";
+import { CopyEmail } from "./CopyEmail";
 
 export default function Profile() {
     return (
