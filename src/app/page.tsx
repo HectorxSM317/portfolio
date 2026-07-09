@@ -1,15 +1,12 @@
 import { CentralStage } from "@/components/portfolio/CentralStage";
-import ConceptsLearned from "@/components/portfolio/ConceptsLearned";
 import MobileProjectFeed from "@/components/portfolio/MobileProjectFeed";
 import Profile from "@/components/portfolio/Profile";
 import ProjectCard from "@/components/portfolio/ProjectCard";
-import SaltusSection from "@/components/portfolio/SaltusSection";
 import { ProjectScrollHandler } from "@/components/portfolio/ProjectScrollHandler";
 
 export default function PortfolioPage() {
 
   return (
-    /* El contenedor principal */
     <main className="min-h-screen md:h-screen md:overflow-hidden flex flex-col p-4 md:p-6 bg-zinc-950 text-white">
       <ProjectScrollHandler />
       {/* Mobile View */}
@@ -56,12 +53,12 @@ export default function PortfolioPage() {
         >
           <ProjectCard id="sac_web" status="working" />
         </section>
-        {/* 6. Project Card 3 (Project 4) */}
+        {/* 6. Project Card 3 (sam) */}
         <section
           className="md:col-span-3 md:row-span-2 rounded-2xl md:p-6 lg:p-0 animate-fade-up"
           style={{ animationDelay: '900ms' }}
         >
-          <ProjectCard id="project4" />
+          <ProjectCard id="sam" />
         </section>
       </div>
     </main>
