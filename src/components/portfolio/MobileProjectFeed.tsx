@@ -25,7 +25,7 @@ export default function MobileProjectFeed() {
                     {/* Imagen principal (Mostramos la web con object-cover) */}
                     <div className="w-full p-2 aspect-video rounded-xl bg-zinc-950 border border-zinc-800 relative">
                         <img
-                            src={project.imageWeb}
+                            src={project.card_image}
                             alt={project.title}
                             // Te sugiero object-contain aquí también, para evitar recortes raros en móvil
                             className="w-full h-full object-contain opacity-80"
@@ -33,7 +33,7 @@ export default function MobileProjectFeed() {
                     </div>
 
                     {/* NUEVO: Galería Mobile con Scroll Horizontal */}
-                    {project.mobileGallery && project.mobileGallery.length > 0 && (
+                    {project.gallery && project.gallery.length > 0 && (
                         <div className="w-full mt-2">
                             <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-3 block pl-1">
                                 📱 App Mobile
@@ -41,7 +41,7 @@ export default function MobileProjectFeed() {
                             {/* Flex con overflow-x-auto permite deslizar hacia los lados */}
                             {/* Ocultamos la barra de scroll nativa con clases CSS directamente (para que se vea más limpio) */}
                             <div className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
-                                {project.mobileGallery.map((img, idx) => (
+                                {project.gallery.map((img, idx) => (
                                     <div
                                         key={img}
                                         // shrink-0 es vital para que las imágenes no se aplasten para caber en la pantalla
@@ -68,27 +68,6 @@ export default function MobileProjectFeed() {
                             </span>
                         ))}
                     </div>
-
-                    {/* Conceptos Aprendidos */}
-                    {project.concepts.length > 0 && (
-                        <div className="mt-2 p-4 rounded-2xl bg-zinc-950 border border-zinc-800/80">
-                            <span className="text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
-                                🧠 Conceptos Aprendidos
-                            </span>
-                            <div className="flex flex-col gap-3">
-                                {project.concepts.map(concept => (
-                                    <div key={concept.label} className="flex flex-col">
-                                        <span className="text-xs font-bold text-zinc-300">
-                                            {concept.label}
-                                        </span>
-                                        <span className="text-[11px] mt-1 text-zinc-500 leading-relaxed">
-                                            {concept.description}
-                                        </span>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
-                    )}
 
                     {/* Botón CTA - Ancho completo en móvil para que sea un objetivo táctil fácil */}
                     {project.link && (

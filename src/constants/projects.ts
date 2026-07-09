@@ -2,13 +2,12 @@ export interface Project {
     id: string;
     title: string;
     category: string;
+    platform: 'web' | 'mobile';
+    acronym_def?: string;
     description: string;
     techStack: string[];
-    concepts: { label: string; description: string }[];
-    imageWeb: string;
-    imageMobile?: string;
-    mobileGallery?: string[];
-    webGallery?: string[];
+    gallery: string[];
+    card_image: string;
     link?: string;
     github?: string;
 }
@@ -17,30 +16,34 @@ export const PROJECTS_DATA: Record<string, Project> = {
     sac_web: {
         id: 'sac-web',
         title: 'SAC | Web',
+        acronym_def: 'Sistema de agendamiento de citas',
+        platform: "web",
         category: 'SaaS Multi-tenant • Web',
         description: 'Panel administrativo para la gestión de citas, diseñado para administradores de servicios profesionales con dashboard de analíticas.',
         techStack: ['Next.js', 'TanStack Query', 'Tailwind CSS'],
-        concepts: [
-            { label: 'Push Notifications', description: 'Alertas nativas con FCM y Expo Notifications' },
-            { label: 'Multi-tenant', description: 'Datos aislados por negocio en infraestructura compartida' },
-            { label: 'REST API', description: 'Backend propio en Go Fiber sin depender de BaaS' },],
-        imageWeb: '/projects/sac/sac_1.webp',
-        webGallery: ['/projects/sac/sac_1.webp', /* otros screenshots web */],
+        gallery: ['/projects/sac/web/sac_1.webp'],
+        card_image: '/projects/sac/web/sac_1.webp',
         link: 'https://peluquera-demo.saltus.cl',
     },
     sac_app: {
         id: 'sac-app',
         title: 'SAC | App',
+        acronym_def: 'Sistema de agendamiento de citas',
         category: 'SaaS Multi-tenant • Mobile',
+        platform: "mobile",
         description: 'Aplicación nativa para la gestión de citas en tiempo real, enfocada en la experiencia del usuario final y notificaciones push.',
         techStack: ['Expo', 'React Native', 'FCM'],
-        concepts: [
-            { label: 'Push Notifications', description: 'Alertas nativas con FCM y Expo Notifications' },
-            { label: 'Multi-tenant', description: 'Datos aislados por negocio en infraestructura compartida' },
-            { label: 'REST API', description: 'Backend propio en Go Fiber sin depender de BaaS' },],
-        imageWeb: '/projects/sac/dashboard.webp', // Quizás quieras un mockup diferente aquí
-        imageMobile: '/projects/sac/dashboard.webp',
-        mobileGallery: ['/projects/sac/login.webp', '/projects/sac/registro.webp', /* ... */],
+        gallery: [
+            '/projects/sac/mobile/login.webp',
+            '/projects/sac/mobile/registro.webp',
+            '/projects/sac/mobile/dashboard.webp',
+            '/projects/sac/mobile/agenda.webp',
+            '/projects/sac/mobile/cita_rapida.webp',
+            '/projects/sac/mobile/servicios.webp',
+            '/projects/sac/mobile/workers.webp',
+            '/projects/sac/mobile/config.webp'
+        ],
+        card_image: '/projects/sac/mobile/login.webp',
         link: 'https://peluquera-demo.saltus.cl',
     },
     // Aquí añadirás los otros 3 de la derecha conforme los tengas
@@ -48,32 +51,22 @@ export const PROJECTS_DATA: Record<string, Project> = {
         id: 'vigia',
         title: 'Vigía School',
         category: 'EdTech Platform',
+        platform: "web",
         description: 'Gestión académica y comunicación en tiempo real para instituciones educativas.',
         techStack: ['Next.js', 'Supabase', 'Tailwind CSS'],
-        concepts: [
-            { label: 'AbortController', description: 'Cancela fetch en curso cuando el componente se desmonta' },
-            { label: 'Server Actions', description: 'Mutaciones directas al servidor' },
-            { label: 'Server Components', description: 'HTML generado en servidor' },],
-        imageWeb: '/projects/vigia-school/dashboard.png',
+        gallery: ['/projects/vigia-school/dashboard.png', '/projects/vigia-school/alumnList.png', '/projects/vigia-school/attendance.png'],
+        card_image: '/projects/vigia-school/dashboard.png',
         link: 'https://vigia-school.vercel.app',
-        webGallery: ['/projects/vigia-school/dashboard.png', '/projects/vigia-school/alumnList.png', '/projects/vigia-school/attendance.png'],
     },
-    project3: {
-        id: 'project3',
-        title: 'Project 3',
-        category: 'Category 3',
-        description: 'Description 3',
-        techStack: ['Tech 3'],
-        concepts: [{ label: 'Concept 3', description: 'Description 3' }],
-        imageWeb: '/projects/project3-desktop.png',
-    },
-    project4: {
-        id: 'project4',
-        title: 'Project 4',
-        category: 'Category 4',
+    sam: {
+        id: 'sam',
+        title: 'SAM | Web',
+        acronym_def: 'Sistema de autoatención de mesas',
+        category: 'SaaS • Web',
+        platform: 'web',
         description: 'Description 4',
         techStack: ['Tech 4'],
-        concepts: [{ label: 'Concept 4', description: 'Description 4' }],
-        imageWeb: '/projects/project4-desktop.png',
+        gallery: [],
+        card_image: '/projects/sac/web/sac_1.webp',
     },
 };
