@@ -17,7 +17,7 @@ export default function SaltusSection() {
                         <h3 className="text-xl font-bold text-zinc-100 tracking-tight">Saltus</h3>
                     </div>
                     <p className="text-sm text-zinc-400 leading-relaxed">
-                        Estudio de desarrollo especializado en crear aplicaciones escalables y de alto rendimiento.
+                        SAC | Sistema de agendamiento de citas
                     </p>
                 </div>
 
@@ -32,8 +32,8 @@ export default function SaltusSection() {
 
                 {/* Parte Inferior: Link Externo */}
                 <div className="hidden md:flex flex-col gap-2 w-full">
-                    <ProjectButton id="saltus" title="Saltus" status="En desarrollo" />
-                    <ProjectButton id="sac" title="SAC | Sistema de agendamiento de citas" />
+                    <ProjectButton id="sac_web" title="SAC | Web" />
+                    <ProjectButton id="sac_app" title="SAC | App" />
                 </div>
             </div>
         </>

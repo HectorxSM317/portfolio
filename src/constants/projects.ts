@@ -14,33 +14,33 @@ export interface Project {
 }
 
 export const PROJECTS_DATA: Record<string, Project> = {
-    saltus: {
-        id: 'saltus',
-        title: 'Saltus',
-        category: 'SaaS Multi-tenant • Web & Mobile',
-        description: 'Sistema integral de gestión de citas diseñado para optimizar el flujo de trabajo de servicios profesionales. Incluye panel administrativo, reserva de clientes y sincronización en tiempo real.',
-        techStack: ['Expo', 'Next.js', 'Go', 'TanStack Query', 'Tailwind CSS'],
+    sac_web: {
+        id: 'sac-web',
+        title: 'SAC | Web',
+        category: 'SaaS Multi-tenant • Web',
+        description: 'Panel administrativo para la gestión de citas, diseñado para administradores de servicios profesionales con dashboard de analíticas.',
+        techStack: ['Next.js', 'TanStack Query', 'Tailwind CSS'],
         concepts: [
             { label: 'Push Notifications', description: 'Alertas nativas con FCM y Expo Notifications' },
             { label: 'Multi-tenant', description: 'Datos aislados por negocio en infraestructura compartida' },
             { label: 'REST API', description: 'Backend propio en Go Fiber sin depender de BaaS' },],
-        imageWeb: '/sac_1.png',
-        imageMobile: '/sac_2.png',
-        link: 'https://sac-demo.com',
+        imageWeb: '/projects/sac/sac_1.webp',
+        webGallery: ['/projects/sac/sac_1.webp', /* otros screenshots web */],
+        link: 'https://peluquera-demo.saltus.cl',
     },
-    sac: {
-        id: 'sac',
-        title: 'SAC',
-        category: 'SaaS Multi-tenant • Web & Mobile',
-        description: 'Sistema integral de gestión de citas diseñado para optimizar el flujo de trabajo de servicios profesionales. Incluye panel administrativo, reserva de clientes y sincronización en tiempo real.',
-        techStack: ['Expo', 'Next.js', 'Go', 'TanStack Query', 'Tailwind CSS'],
+    sac_app: {
+        id: 'sac-app',
+        title: 'SAC | App',
+        category: 'SaaS Multi-tenant • Mobile',
+        description: 'Aplicación nativa para la gestión de citas en tiempo real, enfocada en la experiencia del usuario final y notificaciones push.',
+        techStack: ['Expo', 'React Native', 'FCM'],
         concepts: [
             { label: 'Push Notifications', description: 'Alertas nativas con FCM y Expo Notifications' },
             { label: 'Multi-tenant', description: 'Datos aislados por negocio en infraestructura compartida' },
-            { label: 'REST API', description: 'Consumo de backend propio en Go' },],
-        imageWeb: '/projects/sac/sac_1.png',
-        imageMobile: '/projects/sac/dashboard.png',
-        mobileGallery: ['/projects/sac/login.png', '/projects/sac/registro.png', '/projects/sac/agenda.png', '/projects/sac/cita_rapida.png', '/projects/sac/servicios.png', '/projects/sac/config.png'],
+            { label: 'REST API', description: 'Backend propio en Go Fiber sin depender de BaaS' },],
+        imageWeb: '/projects/sac/dashboard.webp', // Quizás quieras un mockup diferente aquí
+        imageMobile: '/projects/sac/dashboard.webp',
+        mobileGallery: ['/projects/sac/login.webp', '/projects/sac/registro.webp', /* ... */],
         link: 'https://peluquera-demo.saltus.cl',
     },
     // Aquí añadirás los otros 3 de la derecha conforme los tengas

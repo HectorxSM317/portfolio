@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react';
 import { useProjectStore } from '@/store/useProjectStore';
 import { PROJECTS_DATA } from '@/constants/projects';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
+import Image from 'next/image';
 
 export function CentralStage() {
     const { projectActive } = useProjectStore();
@@ -43,11 +44,18 @@ export function CentralStage() {
 
             <div className="relative w-full flex-1 bg-zinc-900/50 rounded-xl border border-zinc-800 overflow-hidden group">
                 <div className={`absolute inset-0 md:p-2 flex items-center justify-center transition-opacity duration-500 ${(project.mobileGallery || project.webGallery) ? 'group-hover:opacity-0' : ''}`}>
-                    <img
+                    <Image
+                        src={project.imageWeb}
+                        alt={project.title}
+                        width={1920}
+                        height={1080}
+                        priority={true}
+                    />
+                    {/* <img
                         src={project.imageWeb}
                         alt={project.title}
                         className="w-full h-full object-contain opacity-80 rounded-xl drop-shadow-2xl"
-                    />
+                    /> */}
                     {project.imageMobile && (
                         <div className="absolute md:bottom-6 md:right-8 bottom-2 right-2 w-28 md:w-32 aspect-9/19 bg-zinc-950 rounded-3xl border-4 border-zinc-800 shadow-[0_20px_50px_rgba(0,0,0,0.7)] overflow-hidden transition-transform duration-500 group-hover:translate-y-10 group-hover:opacity-0">
                             <img src={project.imageMobile} alt="Mobile version" className="w-full h-full object-cover" />
@@ -56,7 +64,7 @@ export function CentralStage() {
                 </div>
 
                 {project.mobileGallery && project.mobileGallery.length > 0 && (
-                    <div className="absolute inset-0 bg-zinc-950/90 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center p-4">
+                    <div className="absolute inset-0 bg-zinc-950/90 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
                         <div className="relative w-full h-full max-w-2xl mx-auto flex items-center justify-center">
                             {project.mobileGallery.slice(0, 5).map((img, index) => {
                                 const rotation = (index - 2) * 12;
